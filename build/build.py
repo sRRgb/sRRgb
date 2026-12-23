@@ -189,7 +189,7 @@ STACK = [("Main", [("php", "PHP"), ("laravel", "Laravel"), ("mysql", "MySQL")]),
          ("Diagnostics", [("sentry", "Sentry"), ("kibana", "Kibana")]),
          ("Delivery", [("docker", "Docker"), ("jenkins", "Jenkins"), ("githubactions", "GitHub Actions"), ("git", "Git")]),
          ("AI agents", [("claude", "Claude Code"), ("", "Codex"), ("", "OpenAI")]),
-         ("Also", [("javascript", "JavaScript"), ("typescript", "TypeScript"), ("react", "React"), ("nodedotjs", "Node.js"), ("go", "Go")])]
+         ("Also", [("javascript", "JavaScript"), ("go", "Go")])]
 
 
 def icon(name):

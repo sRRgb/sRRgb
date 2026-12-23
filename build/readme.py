@@ -41,7 +41,7 @@ I've been building web products since 2016, mostly in **PHP**. I currently work 
 {more("You want AI agents in the workflow, but not at the cost of quality", "An agent is as good as the rules and checks around it. In the [side project below](#side-project) agents get written rules and recorded decisions, a hook blocks any commit while the checks are red, and every new test has to be seen failing on deliberately broken code first.")}
 ## Stack
 
-{pic("stack", "Main: PHP, Laravel, MySQL. PHP tools: Codeception, PHPStan, Twig. Data and queues: Redis, Elasticsearch, ClickHouse, PostgreSQL, RabbitMQ. APIs: REST, GraphQL, Google APIs. Diagnostics: Sentry, Kibana. Delivery: Docker, Jenkins, GitHub Actions, Git. AI agents: Claude Code, Codex, OpenAI. Also: JavaScript, TypeScript, React, Node.js, Go.")}
+{pic("stack", "Main: PHP, Laravel, MySQL. PHP tools: Codeception, PHPStan, Twig. Data and queues: Redis, Elasticsearch, ClickHouse, PostgreSQL, RabbitMQ. APIs: REST, GraphQL, Google APIs. Diagnostics: Sentry, Kibana. Delivery: Docker, Jenkins, GitHub Actions, Git. AI agents: Claude Code, Codex, OpenAI. Also: JavaScript, Go.")}
 
 ## Side project
 

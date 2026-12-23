@@ -56,7 +56,7 @@ An agent is as good as the rules and checks around it. In the [side project belo
 
 ## Stack
 
-<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Main: PHP, Laravel, MySQL. PHP tools: Codeception, PHPStan, Twig. Data and queues: Redis, Elasticsearch, ClickHouse, PostgreSQL, RabbitMQ. APIs: REST, GraphQL, Google APIs. Diagnostics: Sentry, Kibana. Delivery: Docker, Jenkins, GitHub Actions, Git. AI agents: Claude Code, Codex, OpenAI. Also: JavaScript, TypeScript, React, Node.js, Go." src="assets/stack-light.svg" width="100%"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-m-dark.svg"><source media="(max-width: 600px)" srcset="assets/stack-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img alt="Main: PHP, Laravel, MySQL. PHP tools: Codeception, PHPStan, Twig. Data and queues: Redis, Elasticsearch, ClickHouse, PostgreSQL, RabbitMQ. APIs: REST, GraphQL, Google APIs. Diagnostics: Sentry, Kibana. Delivery: Docker, Jenkins, GitHub Actions, Git. AI agents: Claude Code, Codex, OpenAI. Also: JavaScript, Go." src="assets/stack-light.svg" width="100%"></picture>
 
 ## Side project
 
