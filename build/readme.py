@@ -23,13 +23,13 @@ md = f"""{pic("header", "Serhii Bilofastov. Engineering lead, hands-on backend. 
 
 {link("https://u24.gov.ua/", pic("ukraine", "Stand with Ukraine. Russia's full-scale war against my country has been going on since 24 February 2022. Help Ukraine."))}
 
-I've been building web products since 2016, mostly in **PHP**, with **Go** for some of the newer services. I currently work on the marketing side of a large e-commerce marketplace: we build the systems that support its main products and work closely with the teams behind them. I write backend code, set up processes and work through the hard-to-find problems.
+I've been building web products since 2016, mostly in **PHP**, with **Go** for some of the newer services. I currently work at a large e-commerce company that also runs a marketplace. I'm on the marketing side, where I build many of the projects that support the main products, and at times I work on the core platform too. Besides writing backend code, I set up processes and work through the hard-to-find problems.
 
 {pic("focus", "PHP backend: core platforms, APIs, admin panels, Laravel, MySQL, Redis, Elasticsearch, new services in PHP or Go, tests. Troubleshooting: production errors in Sentry and Kibana, slow spots under high load, failures between services and integrations, process and communication gaps. Leadership: mentoring, processes, sprint planning and backlog, code quality. Legacy and migrations: refactoring, monolith to microservices, data migration; REST and GraphQL contracts. Working with AI agents: Claude Code and Codex, project rules and decisions, hooks that stop a commit if checks fail, tests proven to catch real breakage.")}
 
 ## What I've worked on
 
-{pic("career", "2022 to now: marketing systems for a marketplace. 2021 to 2022: logistics system built from scratch. 2019 to 2021: multi-language support and splitting a monolith. 2018 to 2019: leading a team, REST APIs. 2016 to 2018: full-stack web products.")}
+{pic("career", "2022 to now: e-commerce platform and marketing. 2021 to 2022: logistics system built from scratch. 2019 to 2021: multi-language support and splitting a monolith. 2018 to 2019: leading a team, REST APIs. 2016 to 2018: full-stack web products.")}
 
 ## Problems I can help with
 
