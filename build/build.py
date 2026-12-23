@@ -124,7 +124,7 @@ def header(t, c, m):
     save("header" + m, t, w, h, b, css)
 
 
-FOCUS = [("PHP backend", ["Core platforms, APIs and admin panels", "Laravel, MySQL, Redis, Elasticsearch", "New services built from scratch", "Integration and acceptance tests"],
+FOCUS = [("PHP backend", ["Core platforms, APIs and admin panels", "Laravel, MySQL, Redis, Elasticsearch", "New services from scratch, in PHP or Go", "Integration and acceptance tests"],
           "M7 7L0 14L7 21M23 7L30 14L23 21M18 4L12 24"),
          ("Troubleshooting", ["Production errors, via Sentry and Kibana", "Slow spots in systems under high load", "Failures between services and integrations", "Gaps in process and communication, too"],
           "M12 21a9 9 0 1 0 0-18a9 9 0 0 0 0 18M18.5 18.5L26 26M7.5 12H10L11.5 8.5L13 15L14.2 12H16.5"),
@@ -189,7 +189,7 @@ STACK = [("Main", [("php", "PHP"), ("laravel", "Laravel"), ("mysql", "MySQL")]),
          ("Diagnostics", [("sentry", "Sentry"), ("kibana", "Kibana")]),
          ("Delivery", [("docker", "Docker"), ("jenkins", "Jenkins"), ("githubactions", "GitHub Actions"), ("git", "Git")]),
          ("AI agents", [("claude", "Claude Code"), ("", "Codex"), ("", "OpenAI")]),
-         ("Also", [("javascript", "JavaScript"), ("go", "Go")])]
+         ("Also", [("go", "Go"), ("javascript", "JavaScript")])]
 
 
 def icon(name):
