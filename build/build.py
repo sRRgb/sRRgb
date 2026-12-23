@@ -158,7 +158,7 @@ def focus(t, c, m):
 
 TODAY = datetime.datetime.now(zoneinfo.ZoneInfo("Europe/Kyiv")).date()
 NOW = TODAY.year + TODAY.month / 12  # the current bar grows by itself
-WORK = [("High-load e-commerce and marketplace", 2022, NOW), ("Logistics system built from scratch", 2021, 2022),
+WORK = [("Marketing systems for a marketplace", 2022, NOW), ("Logistics system built from scratch", 2021, 2022),
         ("Multi-language support, monolith split", 2019, 2021), ("Leading a team, REST APIs", 2018, 2019),
         ("Full-stack web products", 2016, 2018)]
 
